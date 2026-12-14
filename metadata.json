@@ -1,0 +1,6 @@
+{
+  "name": "OC Rental Pro | Ocean City Property Management & Direct Bookings",
+  "description": "Premier short-term vacation rental management in Ocean City, MD. Direct guest booking engine, owner revenue dashboard, automated guest communication, and dynamic seasonal pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
